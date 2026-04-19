@@ -1,0 +1,77 @@
+{
+  "pdfPath": "/pdf/document.pdf",
+  "title": "Interactive PDF Experience",
+  "description": "Scroll through to explore the content",
+  "sections": [
+    {
+      "id": "section-1",
+      "page": 1,
+      "label": "Introduction",
+      "caption": "Welcome to the interactive experience. This section introduces the key concepts.",
+      "captionPosition": "right"
+    },
+    {
+      "id": "section-2",
+      "page": 2,
+      "label": "Overview",
+      "caption": "A high-level overview of the main topics covered in this document.",
+      "captionPosition": "right"
+    },
+    {
+      "id": "section-3",
+      "page": 3,
+      "label": "Details",
+      "caption": "Diving deeper into the details and methodology.",
+      "captionPosition": "left"
+    },
+    {
+      "id": "section-4",
+      "page": 4,
+      "label": "Analysis",
+      "caption": "Analysis and insights from the data presented.",
+      "captionPosition": "right"
+    },
+    {
+      "id": "section-5",
+      "page": 5,
+      "label": "Findings",
+      "caption": "Key findings and takeaways from our research.",
+      "captionPosition": "left"
+    },
+    {
+      "id": "section-6",
+      "page": 6,
+      "label": "Charts & Data",
+      "caption": "Visualizations and data supporting our conclusions.",
+      "captionPosition": "right"
+    },
+    {
+      "id": "section-7",
+      "page": 7,
+      "label": "Case Studies",
+      "caption": "Real-world examples and case studies.",
+      "captionPosition": "left"
+    },
+    {
+      "id": "section-8",
+      "page": 8,
+      "label": "Recommendations",
+      "caption": "Our recommendations based on the findings.",
+      "captionPosition": "right"
+    },
+    {
+      "id": "section-9",
+      "page": 9,
+      "label": "Conclusion",
+      "caption": "Summarizing the key points and next steps.",
+      "captionPosition": "left"
+    },
+    {
+      "id": "section-10",
+      "page": 10,
+      "label": "References",
+      "caption": "Sources and further reading.",
+      "captionPosition": "right"
+    }
+  ]
+}
